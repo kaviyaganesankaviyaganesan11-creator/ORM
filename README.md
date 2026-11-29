@@ -1,6 +1,6 @@
-# <img width="1086" height="512" alt="Screenshot 2026-11-29 201635" src="https://github.com/user-attachments/assets/f9a409b6-fbf9-46a6-95f7-f52fa508ec1b" />
+
 Ex02 Django ORM Web Application
-## Date: 
+## Date: 29/11/2026
 
 ## AIM
 To create a Django web application to manage car details using Models and Django Admin.
