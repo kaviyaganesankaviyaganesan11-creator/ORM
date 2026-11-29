@@ -22,6 +22,7 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
+~~~
 admin.py
 
 from django.contrib import admin
@@ -41,7 +42,7 @@ class Cars(models.Model):
 
 class CarsAdmin(admin.ModelAdmin):
     list_display=('mid','mname','collection','year','rating')
-
+~~~
 
 ## OUTPUT
 <img width="1086" height="512" alt="Screenshot 2026-11-29 201635" src="https://github.com/user-attachments/assets/8cc7ab91-e2f5-4f6e-8cb6-16ecf423d40f" />
